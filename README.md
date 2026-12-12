@@ -1,6 +1,8 @@
 # Cycle 2 --4 - Simulation of -bus-topology-Network -NS2
 # Bus Topology Simulation in NS2
+**Name : Nancy Caroleine P R**
 
+**Reg No : 212223060181**
 ## AIM
 
 To create and monitor a Bus Topology and effective data transmission using NS2 Software.
